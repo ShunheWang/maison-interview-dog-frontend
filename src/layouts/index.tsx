@@ -63,7 +63,7 @@ export default function BasicLayout({ children }: Props) {
             src="/assets/logo.png"
             height={32}
             width={32}
-            alt="面试鸭刷题网站 - 程序员鱼皮"
+            alt="面试鸭刷题网站"
           />
         }
         location={{
@@ -72,7 +72,7 @@ export default function BasicLayout({ children }: Props) {
         avatarProps={{
           src: loginUser.userAvatar || "/assets/logo.png",
           size: "small",
-          title: loginUser.userName || "鱼皮鸭",
+          title: loginUser.userName || "小禾禾",
           render: (props, dom) => {
             if (!loginUser.id) {
               return (

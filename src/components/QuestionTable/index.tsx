@@ -38,9 +38,16 @@ const QuestionTable: React.FC = (props: Props) => {
    */
   const columns: ProColumns<API.QuestionVO>[] = [
     {
+      title: "搜索",
+      dataIndex: "searchText",
+      valueType: "text",
+      hideInTable: true,
+    },
+    {
       title: "标题",
       dataIndex: "title",
       valueType: "text",
+      hideInSearch: true,
       render: (_, record) => {
         return <Link href={`/question/${record.id}`}>{record.title}</Link>;
       },
